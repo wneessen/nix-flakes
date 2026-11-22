@@ -18,7 +18,7 @@
 }:
 
 let
-  version = "6.7.8";
+  version = "6.7.9";
   libName = "waterfox-bin-${version}";
 
   policiesJson = writeText "waterfox-policies.json" (
@@ -33,7 +33,7 @@ stdenv.mkDerivation {
   ## hash=$(export VERSION="6.7.8"; nix-prefetch-url --type sha256 https://cdn.waterfox.com/waterfox/releases/$VERSION/Linux_x86_64/waterfox-$VERSION.tar.bz2) && nix hash convert --to sri --hash-algo sha256 ${hash}
   src = fetchurl {
     url = "https://cdn.waterfox.com/waterfox/releases/${version}/Linux_x86_64/waterfox-${version}.tar.bz2";
-    hash = "sha256-Kbi8wCZf3qfc8EccbvjilvSMppc+A5udGBqT57ZU7xU=";
+    hash = "sha256-tSjMpelqLZZ2sCEnfBy2MvnhDb+ifoRYZieHVODIxbY=";
   };
 
   nativeBuildInputs = [
